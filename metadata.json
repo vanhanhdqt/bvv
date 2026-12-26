@@ -1,0 +1,6 @@
+{
+  "name": "Khác biệt — Nâng cấp bản thân kỷ nguyên AI",
+  "description": "Phân tích báo cáo nghiên cứu Sam Altman (25/12/2026) để tìm sự khác biệt giữa AI và con người, tự đánh giá năng lực và lập lộ trình nâng cấp bản thân.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
